@@ -1,0 +1,16 @@
+﻿city,basis,ratio,BC_alk_on_h,CB_alk_starts,equal_damage_h_per_start
+Beijing,fixed_total,1:4.65,1270,98,12.959183673469388
+Jinan,fixed_total,1:4.65,1309,94,13.925531914893616
+Lijiang,fixed_total,1:4.65,977,54,18.09259259259259
+Shanghai,fixed_total,1:4.65,1257,69,18.217391304347824
+Harbin,fixed_total,1:4.65,1439,78,18.44871794871795
+Wuhan,fixed_total,1:4.65,1215,64,18.984375
+Hailar,fixed_total,1:4.65,1191,53,22.471698113207548
+Guangzhou,fixed_total,1:4.65,1552,63,24.634920634920636
+Xiamen,fixed_total,1:4.65,1609,16,100.5625
+Kunming,fixed_total,1:4.65,837,5,167.4
+Changchun,fixed_total,1:4.65,934,-13,
+Chengdu,fixed_total,1:4.65,1493,-27,
+Haikou,fixed_total,1:4.65,981,-27,
+Xian,fixed_total,1:4.65,1039,-61,
+Guiyang,fixed_total,1:4.65,1176,-82,

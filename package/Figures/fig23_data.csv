@@ -1,0 +1,3 @@
+capacity_MW,stacks,duplicated_BOP_skids,shared_BOP_skids,duplicated_BOP_energy_kWh,shared_BOP_energy_kWh,reported_BOP_energy_saving_percent,duplicated_system_kWh_per_kg_H2,shared_system_kWh_per_kg_H2,profile_hours,source_doi
+10,8,8,4,21568,15764,27,54.0,52.9,168,10.1016/j.enconman.2026.121416
+100,80,80,20,215678,141719,34,54.0,52.6,168,10.1016/j.enconman.2026.121416

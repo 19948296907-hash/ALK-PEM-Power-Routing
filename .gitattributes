@@ -1,0 +1,4 @@
+# Keep the bytes covered by the original manifest on every platform.
+* text=auto eol=lf
+/package/** -text -filter -working-tree-encoding -ident
+/archive/*.zip binary -filter -working-tree-encoding -ident

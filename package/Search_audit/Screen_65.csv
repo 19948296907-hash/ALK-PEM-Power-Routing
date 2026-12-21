@@ -1,0 +1,66 @@
+﻿Screen,Row,DOI,Report if DOI absent,S terms,O terms,B terms,Both technologies,Update row,Decision,Ref,Basis,Reason or comparison
+1,130,,Degradation Assessment for Dynamic Operation of Alkaline Electrolysis Powered by Renewable Energy,alkaline electrolyzer,,degradation,0,,Outside focused comparison,,Title and abstract,Dynamic degradation of alkaline electrolysis.
+2,155,10.1002/er.7953,,PEMWE,,degradation,0,,Outside focused comparison,,Title and abstract,Effect of the lower voltage limit in a PEM electrolyzer.
+3,183,10.1016/j.apenergy.2024.124299,,multi-electrolyzer,power allocation | scheduling,,0,,Outside focused comparison,,Title and abstract,Priority scheduling across multiple units. No explicit joint ALK–PEM comparison was identified.
+4,184,10.1016/j.apenergy.2024.124636,,PEMWE,,degradation,0,,Outside focused comparison,,Title and abstract,Thermal storage and PEM standby.
+5,185,10.1016/j.apenergy.2024.124645,,hybrid,,degradation | techno-economic,0,,Outside focused comparison,,Title and abstract,The hybrid plant combines alkaline electrolysis and a PEM fuel cell.
+6,188,10.1016/j.apenergy.2025.126962,,AEL,state transition,degradation,0,,Outside focused comparison,,Title and abstract,Sorting and rotation in a fleet of alkaline units.
+7,196,10.1016/j.cjche.2025.09.029,,ALK,,techno-economic,0,,Outside focused comparison,,Title and abstract,Gas scrubbing in an alkaline system.
+8,202,10.1016/j.compchemeng.2026.109582,,PEM electrolyzer,,degradation,0,,Outside focused comparison,,Title and abstract,Digital monitoring of PEM electrolysis.
+9,207,10.1016/j.egyr.2024.01.031,,alkaline electrolyzer | AEL | hybrid,scheduling,,0,,Outside focused comparison,,Title and abstract,Wind and solar are combined. The management comparison does not establish joint ALK–PEM operation.
+10,210,10.1016/j.egyr.2025.108968,,AEL,,,1,,Outside focused comparison,,Title and abstract,"Heat integration across technologies, without joint allocation to an ALK–PEM plant."
+11,218,10.1016/j.enconman.2025.120186,,hybrid,scheduling,degradation,0,,Outside focused comparison,,Title and abstract,Storage coordination includes a PEM fuel cell. No joint dispatch of ALK and PEM electrolyzers was identified.
+12,221,10.1016/j.enconman.2026.121305,,PEM electrolyzer,model predictive control,,0,,Outside focused comparison,,Title and abstract,Control of PEM heat recovery and heat pumps.
+13,225,10.1016/j.energy.2024.132181,,AWE,,LCOH | techno-economic,0,,Outside focused comparison,,Title and abstract,Heat recovery and district heating from an alkaline plant.
+14,227,10.1016/j.energy.2025.135309,,alkaline electrolyzer | AEL | multi-electrolyzer,scheduling,,0,,Outside focused comparison,,Title and abstract,Heat recovery and network operation. No joint ALK–PEM comparator was identified.
+15,229,10.1016/j.energy.2025.138147,,hybrid,,techno-economic,0,,Outside focused comparison,,Title and abstract,The hybrid designation concerns renewable sources. No joint ALK–PEM comparison was identified.
+16,232,10.1016/j.est.2026.121158,,hybrid,power allocation,degradation | lifetime,0,6,Previous decision,,Prior decision and bibliographic record,Battery and power-to-gas management. No joint ALK–PEM comparison in the abstract. See Update_6.csv.
+17,235,10.1016/j.fuel.2025.137919,,PEMWE,,degradation,0,,Outside focused comparison,,Title and abstract,Membrane and catalyst degradation in PEM electrolysis.
+18,236,10.1016/j.gloei.2025.10.008,,alkaline electrolyzer,model predictive control,lifetime,0,,Outside focused comparison,,Title and abstract,Review focused on alkaline control and converter integration.
+19,237,10.1016/j.heliyon.2024.e32312,,alkaline electrolyzer,power allocation,,1,,Add,126,"Table 2, PDF p. 11",An off-grid array of 800 kW in three technology configurations.
+20,251,10.1016/j.ijhydene.2017.10.045,,,,lifetime,1,,Outside focused comparison,,Title and abstract,Expert elicitation on costs and performance across technologies.
+21,254,10.1016/j.ijhydene.2020.03.109,,,,,1,,Outside focused comparison,,Title and abstract,Survey of water electrolysis research.
+22,255,10.1016/j.ijhydene.2020.10.019,,,dispatch,techno-economic,0,,Outside focused comparison,,Title and abstract,Multiple operating states. No quantitative allocation between ALK and PEM was identified.
+23,257,10.1016/j.ijhydene.2022.07.169,,PEMWE,,degradation,0,,Outside focused comparison,,Title and abstract,Heat recovery from PEM electrolysis.
+24,259,10.1016/j.ijhydene.2023.01.044,,AEL | PEMEL,,,1,,Outside focused comparison,,Title and abstract,Review of flexibility across technologies.
+25,266,10.1016/j.ijhydene.2024.02.139,,AWE | PEMWE | hybrid,,LCOH,1,,Outside focused comparison,,Title and abstract,"Technology survey with separate ALK and PEM estimates, without a common dispatch test."
+26,269,10.1016/j.ijhydene.2024.06.342,,,,,1,,Outside focused comparison,,Title and abstract,General review of renewable electrolysis technologies.
+27,270,10.1016/j.ijhydene.2024.07.428,,AWE,,,1,,Outside focused comparison,,Title and abstract,Review of advances in alkaline electrolysis.
+28,271,10.1016/j.ijhydene.2024.09.273,,AWE,power allocation,,0,,Outside focused comparison,,Title and abstract,Frequency support from an alkaline fleet.
+29,274,10.1016/j.ijhydene.2024.10.426,,ALK | hybrid,power allocation,,1,,Add,124,"Table 4, p. 591",Optimized frequency decomposition of an input shared by ALK and PEM.
+30,278,10.1016/j.ijhydene.2024.12.002,,hybrid,,lifetime | LCOH | techno-economic,0,,Outside focused comparison,,Title and abstract,The hybrid label concerns wind and PV. No joint ALK–PEM dispatch result was identified.
+31,279,10.1016/j.ijhydene.2024.12.078,,AEL,,,1,,Outside focused comparison,,Title and abstract,Technology and cost projections across electrolyzer types.
+32,280,10.1016/j.ijhydene.2024.12.518,,hybrid,dispatch,,0,,Outside focused comparison,,Title and abstract,The case study treats integration of different electrolyzer technologies as future work.
+33,281,10.1016/j.ijhydene.2025.01.243,,PEMWE,,degradation,0,,Outside focused comparison,,Title and abstract,PEM response to variable load.
+34,284,10.1016/j.ijhydene.2025.01.462,,alkaline electrolyzer,,LCOH,0,,Outside focused comparison,,Title and abstract,Controls for starting alkaline electrolyzers.
+35,287,10.1016/j.ijhydene.2025.02.438,,hybrid,,,1,,Add,128,"Table 1, p. 572",A wind–solar system with a conventional or a proposed hybrid design.
+36,288,10.1016/j.ijhydene.2025.02.440,,,,,1,,Outside focused comparison,,Title and abstract,Digital twins for hydrogen safety and reliability.
+37,291,10.1016/j.ijhydene.2025.150301,,AEL | hybrid | multi-electrolyzer,scheduling | model predictive control,,0,,Outside focused comparison,,Title and abstract,The case study addresses multiscale PV control. Hybrid electrolyzers appear in discussion of prior work.
+38,292,10.1016/j.ijhydene.2025.150711,,hybrid,,degradation,0,,Outside focused comparison,,Title and abstract,Activation and redundancy in a hydrogen system. No joint ALK–PEM allocation result was identified.
+39,298,10.1016/j.ijhydene.2026.154416,,PEM electrolyzer,model predictive control,,0,,Outside focused comparison,,Title and abstract,Desalination and PEM operation.
+40,301,10.1016/j.ijhydene.2026.154836,,PEM electrolyzer,,degradation | lifetime,0,,Outside focused comparison,,Title and abstract,Membrane wear and efficiency in PEM electrolysis.
+41,321,10.1016/j.jpowsour.2024.235010,,hybrid,scheduling,,1,,Add,122,"Tables 5 and 6, PDF pp. 9–10","Wind and PV scheduling with simple start–stop, rotation and forecast-based rolling optimization."
+42,322,10.1016/j.jpowsour.2025.238968,,PEM electrolyzer,,degradation,0,,Outside focused comparison,,Title and abstract,Degradation of a PEM electrolyzer supplied by wind.
+43,333,10.1016/j.renene.2015.07.066,,,,,1,,Outside focused comparison,,Title and abstract,Power-to-gas review.
+44,336,10.1016/j.renene.2023.119074,,PEM electrolyzer,power allocation,,0,,Outside focused comparison,,Title and abstract,PV and PEM sequence control.
+45,337,10.1016/j.renene.2023.119198,,,scheduling,HTO,0,,Outside focused comparison,,Title and abstract,Thermal dynamics and impurity constraints. No common ALK–PEM dispatch comparison was identified.
+46,339,10.1016/j.renene.2024.121116,,ALK | multi-electrolyzer,,,1,,Add,123,"Table 6, conventional operating conditions",Progressive loading and collaborative operation of wind–solar arrays.
+47,352,10.1016/j.rser.2025.116162,,,,,1,,Outside focused comparison,,Title and abstract,Review of technological innovation and economic viability.
+48,353,10.1016/j.rser.2025.116192,,hybrid,,LCOH | techno-economic,0,,Outside focused comparison,,Title and abstract,Review of hybrid energy systems and storage.
+49,359,10.1016/j.segy.2025.100207,,alkaline electrolyzer,,techno-economic,0,,Outside focused comparison,,Title and abstract,District heating and waste heat integration.
+50,362,10.1016/j.seta.2026.104864,,multi-electrolyzer,scheduling,,0,,Outside focused comparison,,Title and abstract,Rolling optimization of grid-connected PEM loads.
+51,416,10.1109/CIEEC60922.2024.10583774,,alkaline electrolyzer | hybrid,,,1,,Add,127,"Table II, p. 4739","Wind-driven sizing for ALK, PEM and a hybrid plant."
+52,417,10.1109/JPROC.2011.2156750,,,,,1,,Outside focused comparison,,Title and abstract,Overview of current and future electrolysis technologies.
+53,437,10.1149/1945-7111/adc23f,,PEMWE,,degradation,0,,Outside focused comparison,,Title and abstract,Reversible PEM losses.
+54,439,10.1149/1945-7111/add184,,PEMWE,,degradation,0,,Outside focused comparison,,Title and abstract,Long-duration PEM testing.
+55,459,10.2139/ssrn.5275001,,heterogeneous,power allocation,degradation,0,4,Previous decision,,Prior decision and bibliographic record,Likely earlier version of [100] based on title and first author. Decision recorded in Update_6.csv.
+56,460,10.2139/ssrn.5589514,,multi-electrolyzer,scheduling | dispatch | state transition | rolling optimization,,0,,Outside focused comparison,,Title and abstract,Cluster forecasting and compensation. Discussion of hybrid dispatch cites prior work.
+57,461,10.2139/ssrn.5897306,,AWE,scheduling | model predictive control,degradation,0,5,Previous decision,,Prior decision and bibliographic record,Likely earlier version of [101] based on title and first author. Decision recorded in Update_6.csv.
+58,463,10.24018/ejece.2025.9.5.753,,hybrid,power sharing,,1,,Add,125,"Figs. 4–5, pp. 62–63",Two layers of droop control in MATLAB/Simulink.
+59,479,10.3390/app15063135,,AWE | hybrid,,,1,,Add,129,"Table 3, PDF p. 14","Wind, PV and battery with alternative sizing objectives."
+60,485,10.3390/en17143370,,heterogeneous,scheduling,,0,,Outside focused comparison,,Title and abstract,Modular scheduling and module heterogeneity. No explicit paired ALK–PEM dispatch result was identified.
+61,487,10.3390/ma18214826,,,,,1,,Outside focused comparison,,Title and abstract,Review of green hydrogen technologies.
+62,488,10.3390/membranes12020109,,PEM electrolyzer,,degradation,0,,Outside focused comparison,,Title and abstract,Converter ripple and PEM degradation.
+63,494,10.48550/arXiv.2507.02887,,hybrid,,degradation,0,,Outside focused comparison,,Title and abstract,PEM membrane modeling.
+64,495,10.48550/arXiv.2510.22782,,heterogeneous,model predictive control,,0,,Outside focused comparison,,Title and abstract,Multiscale energy market bidding. No joint ALK–PEM dispatch result was identified.
+65,496,10.54963/neea.v3i2.308,,hybrid,,degradation | lifetime,0,,Outside focused comparison,,Title and abstract,"Hybrid operating modes and storage management, without a paired ALK–PEM dispatch test."

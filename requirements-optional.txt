@@ -1,0 +1,8 @@
+# Versions used for V08 with CPython 3.13.4. No packages are needed for
+# the snapshot check, the evidence audits or the main numerical pipeline.
+# Independent arithmetic check
+numpy==2.2.6
+# Figure rendering
+reportlab==4.4.4
+pypdfium2==5.6.0
+Pillow==11.3.0

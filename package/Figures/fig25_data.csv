@@ -1,0 +1,7 @@
+source_doi,source_page,source_table,method,production_gate_lcoh_eur_per_kg,replacement_annuity_eur_per_year
+10.1016/j.ijhydene.2025.153113,9,2,Vdeg-MP,4.006,6076043
+10.1016/j.ijhydene.2025.153113,9,2,DV-weighted,4.040,5159678
+10.1016/j.ijhydene.2025.153113,9,2,Equal,4.044,6980774
+10.1016/j.ijhydene.2025.153113,9,2,ADB,4.077,5046533
+10.1016/j.ijhydene.2025.153113,9,2,Round Robin,4.375,9592043
+10.1016/j.ijhydene.2025.153113,9,2,DV-order,5.046,6687923
