@@ -1,6 +1,6 @@
 # Power allocation between alkaline and PEM electrolyzers
 
-**V08 · Supplementary data and code · Private working copy**
+**Supplementary data and code · V08**
 
 [Original ZIP](archive/ALK-PEM-V08-06.zip) · [Browse the package](package/) · [Data guide](docs/data-guide.md) · [Reproduction steps](docs/reproduce.md) · [File manifest](package/MANIFEST.csv)
 
@@ -42,4 +42,4 @@ The 15 city series each cover one typical meteorological year. The [reconstructe
 
 The [original archive](archive/ALK-PEM-V08-06.zip) retains the V08 file bytes under a shorter filename. Its SHA-256 is recorded in [SHA256SUMS](SHA256SUMS). The [package directory](package/README.md) is a byte-for-byte extraction. The repository guides and check script sit outside that snapshot.
 
-This private repository has no public data DOI or general redistribution licence. Confirm the data, code and third-party permissions before sharing. The [package notes](package/README.md#reuse-boundaries) describe exclusions and software assistance. The Git history identifies changes to the repository and does not assign research authorship.
+The data and code are available without signing in. The [v08 tag](https://github.com/19948296907-hash/ALK-PEM-Power-Routing/tree/v08/package) identifies the files used in the review. No general redistribution licence is granted. The [package notes](package/README.md#reuse-boundaries) describe the scope of the data, third-party materials and software assistance. The Git history records repository changes and does not assign research authorship.
